@@ -1,11 +1,11 @@
 {
   "name": "paseo-host-switch",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Press a shortcut (Cmd+B by default) on the New workspace screen to move to the next host.",
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/binochoi/paseo-host-switch.git"
+    "url": "git+https://github.com/binochoi/paseo-host-switch.git"
   },
   "files": [
     "paseo-plugin.json",
@@ -17,7 +17,6 @@
     "shared/",
     "assets/"
   ],
-  "private": true,
   "scripts": {
     "typecheck": "tsc --noEmit"
   },
@@ -28,5 +27,8 @@
     "react-native": "0.81.5",
     "typescript": "^5.9.3",
     "zod": "^4.6.7"
+  },
+  "publishConfig": {
+    "access": "public"
   }
 }
