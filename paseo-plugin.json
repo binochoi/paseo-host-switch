@@ -1,18 +1,19 @@
 {
   "id": "host-switch",
   "name": "Host switch",
-  "description": "Press Cmd+B on the New workspace screen to move to the next host.",
+  "description": "Press a shortcut (Cmd+B by default) on the New workspace screen to move to the next host.",
   "media": [
     "assets/screenshot.png",
-    "assets/demo.mp4"
+    "assets/demo.mp4",
+    "assets/settings.png"
   ],
   "requirements": {
-    "paseo": ">=0.16.0"
+    "paseo": ">=0.18.0"
   },
   "translations": {
     "ko": {
       "name": "호스트 전환",
-      "description": "새 작업 공간 화면에서 Cmd+B를 누르면 다음 호스트로 넘어갑니다."
+      "description": "새 작업 공간 화면에서 단축키(기본 Cmd+B)를 누르면 다음 호스트로 넘어갑니다."
     }
   }
 }
